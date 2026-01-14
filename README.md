@@ -1,4 +1,4 @@
-# Web3Accelaratorgranthub-
+# Web3Accelaratorgranthub
 Establishment of a neutral, open-source infrastructure that removes friction from grant access, equips builders with intelligent tools to align proposals with ecosystem priorities, and enforces transparent execution and reporting, thereby improving funding outcomes and strengthening long-term innovation across Web3 ecosystems.
 
 # Web3 Grant Hub
@@ -34,6 +34,37 @@ Web3 Grant Hub is a neutral, open-source infrastructure designed to remove frict
 ### **Installation**
 
 ```bash
+web3-grant-hub/
+├── README.md
+├── LICENSE
+├── .gitignore
+├── package.json
+├── backend/
+│   ├── server.js
+│   ├── api/
+│   │   └── grants.js
+│   └── models/
+│       └── grant.js
+├── frontend/
+│   ├── src/
+│   │   ├── App.js
+│   │   ├── index.js
+│   │   └── components/
+│   │       └── Dashboard.js
+│   └── public/
+│       └── index.html
+├── ai-tools/
+│   ├── proposal-assistant/
+│   │   └── assistant.js
+│   └── analytics/
+│       └── metrics.js
+├── docs/
+│   └── grant-guidelines.md
+├── scripts/
+│   └── data-sync.js
+└── tests/
+    └── backend.test.js
 git clone https://github.com/<your-username>/web3-grant-hub.git
 cd web3-grant-hub
 npm install
+
